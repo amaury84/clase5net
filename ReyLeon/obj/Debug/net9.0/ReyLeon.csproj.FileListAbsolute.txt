@@ -1,0 +1,14 @@
+C:\Users\Docente\Documents\clase5net\ReyLeon\bin\Debug\net9.0\ReyLeon.exe
+C:\Users\Docente\Documents\clase5net\ReyLeon\bin\Debug\net9.0\ReyLeon.deps.json
+C:\Users\Docente\Documents\clase5net\ReyLeon\bin\Debug\net9.0\ReyLeon.runtimeconfig.json
+C:\Users\Docente\Documents\clase5net\ReyLeon\bin\Debug\net9.0\ReyLeon.dll
+C:\Users\Docente\Documents\clase5net\ReyLeon\bin\Debug\net9.0\ReyLeon.pdb
+C:\Users\Docente\Documents\clase5net\ReyLeon\obj\Debug\net9.0\ReyLeon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Docente\Documents\clase5net\ReyLeon\obj\Debug\net9.0\ReyLeon.AssemblyInfoInputs.cache
+C:\Users\Docente\Documents\clase5net\ReyLeon\obj\Debug\net9.0\ReyLeon.AssemblyInfo.cs
+C:\Users\Docente\Documents\clase5net\ReyLeon\obj\Debug\net9.0\ReyLeon.csproj.CoreCompileInputs.cache
+C:\Users\Docente\Documents\clase5net\ReyLeon\obj\Debug\net9.0\ReyLeon.dll
+C:\Users\Docente\Documents\clase5net\ReyLeon\obj\Debug\net9.0\refint\ReyLeon.dll
+C:\Users\Docente\Documents\clase5net\ReyLeon\obj\Debug\net9.0\ReyLeon.pdb
+C:\Users\Docente\Documents\clase5net\ReyLeon\obj\Debug\net9.0\ReyLeon.genruntimeconfig.cache
+C:\Users\Docente\Documents\clase5net\ReyLeon\obj\Debug\net9.0\ref\ReyLeon.dll
